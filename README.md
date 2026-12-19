@@ -47,3 +47,21 @@ python3 -m venv .venv
 Attendance is a percentage, study time is in hours per day and all marks are
 out of 100. The four inputs are attendance, study time, assignment marks
 and quiz marks. Final marks determine the target, so they are excluded from X.
+
+## How to check the example run
+
+| Check | Expected result for the supplied CSV |
+| --- | --- |
+| Original table | 20 rows, 7 columns, no missing values |
+| Final marks | Average 71.50, highest 95 (Sana), lowest 45 (Hamza) |
+| Attendance below 75% | Bilal, Faiz, Noor, Hamza and Zain |
+| Most common interval | 75 to 84 inclusive, with 6 students |
+| Labels | 15 passes and 5 failures |
+| Training and test sets | 15 and 5 rows, respectively, with matching labels |
+
+The cutoff matters. Ali scored 60 and passed. Bilal scored 59 and failed.
+Ali's attendance was exactly 75%, so he is outside the below-75% group.
+
+The scatter plot slopes upward, but students who studied for two hours
+scored 59, 60 and 73. Study time alone cannot explain every result.
+The sample shows an association and cannot establish cause and effect.
